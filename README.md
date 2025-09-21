@@ -51,4 +51,4 @@ It’s where I refine my DevOps workflow and test production-grade setups on a s
 
 - [GitHub](https://github.com/sguldemond)
 - [LinkedIn](https://linkedin.com/in/stan-syfert-56291b120)
-- 📧 stansyfert@gmail.com
+- stansyfert[at]gmail.com
