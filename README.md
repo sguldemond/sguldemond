@@ -2,7 +2,9 @@
 
 **Senior Backend & DevOps Engineer**
 
-📍 The Netherlands
+- 📍 The Netherlands
+- [LinkedIn](https://linkedin.com/in/stan-syfert-56291b120)
+- stansyfert[at]gmail.com
 
 Since 2018, I’ve been building systems that are **scalable, reliable, and developer-friendly**.
 I enjoy bridging backend, frontend, and infrastructure — creating seamless products from design to deployment.
@@ -44,9 +46,3 @@ It’s where I refine my DevOps workflow and test production-grade setups on a s
 - **Gemeente Amsterdam** — *Lead Developer*
   - **Object Detection Kit**: Built an open-source recognition platform for detecting illegal waste.
   - **Decode Digital Identity**: Created a passport verification prototype, presented at an EU conference in Turin.
-
-## 📫 Connect with me
-
-- [GitHub](https://github.com/sguldemond)
-- [LinkedIn](https://linkedin.com/in/stan-syfert-56291b120)
-- stansyfert[at]gmail.com
