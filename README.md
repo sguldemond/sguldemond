@@ -1,6 +1,6 @@
-# 👋 Hi, I'm Stan Syfert
+# Stan Syfert
 
-**Senior Backend + Frontend + DevOps Engineer**
+**Senior Backend & DevOps Engineer**
 
 📍 The Netherlands
 
@@ -12,7 +12,7 @@ I enjoy bridging backend, frontend, and infrastructure — creating seamless pro
 ## 🚀 Featured Project
 
 ### [🏠 Homelab](https://github.com/sguldemond/homelab)
-My personal **homelab** where I experiment with infrastructure-as-code, Kubernetes, monitoring, and self-hosted services.
+My personal **Homelab** where I experiment with infrastructure-as-code, Kubernetes, monitoring, and self-hosted services.
 It’s where I refine my DevOps workflow and test production-grade setups on a smaller scale.
 
 ---
