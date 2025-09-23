@@ -19,13 +19,11 @@ It’s where I refine my DevOps workflow and test production-grade setups on a s
 
 ## 🛠️ Technical Focus
 
-- **Backend**: Python (expert), Django, FastAPI, Flask, DRF
-- **Frontend**: React, SvelteKit, VueJS
-- **DevOps & Platform**: Kubernetes, Ansible, Helm, Terraform, Docker, CI/CD (Azure DevOps, GitLab, GitHub Actions)
-- **Auth/SSO**: Microsoft Entra ID (OIDC), Django Authentication
+- **Frameworks**: Django/DRF, FastAPI, SvelteKit
+- **DevOps**: Kubernetes, Ansible, Helm, Docker, CI/CD, GitOps, Azure DevOps, GitLab, GitHub Actions
 - **Databases & Messaging**: PostgreSQL, TimescaleDB, Redis, RabbitMQ
 - **Testing**: Maestro, BrowserStack, Appium, Cucumber, Pytest, Locust
-- **Observability**: Grafana, Prometheus, Azure Application Insights
+- **Observability**: Grafana, Prometheus, Loki, Azure Application Insights
 
 ---
 
